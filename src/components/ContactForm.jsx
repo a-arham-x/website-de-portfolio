@@ -27,12 +27,12 @@ export default function ContactForm() {
 
         if (data.success) {
             toast.success('Email sent successfully', {
-                style: { backgroundColor: '#32de84', color: '#fff' }
+                style: { backgroundColor: '#32de84', color: '#fff', fontFamily: 'Open Sans, sans-serif' }
             });
         } else {
             console.log("Unsuccessful in sending the email")
             toast.error('Sorry, failed to send your email', {
-                style: { backgroundColor: '#E32636', color: '#fff' }
+                style: { backgroundColor: '#E32636', color: '#fff', fontFamily: 'Open Sans, sans-serif' }
             });
         }
     };
