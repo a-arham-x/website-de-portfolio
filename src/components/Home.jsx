@@ -40,7 +40,7 @@ function Home() {
                     <div className="top-text">
                         <h1 className="typing">{text}</h1>
                         <p>
-                            I'm a Full Stack Developer and develop websites, user interfaces and software applications
+                            I'm a Software Engineer specializing in full-stack development and AWS cloud solutions.
                         </p>
                         <ResumeDownloader />
                     </div>

@@ -6,13 +6,13 @@ function Experience() {
             title: "Software Engineer at Recce",
             img: require("./images/recce.jpeg"),
             duration: "March 2025 - Present",
-            description: `Recce is a movie discovery and review platform that allows users to share 
-                          their opinions, explore reviews, and discover their next watch. As a Software Engineer 
-                          at Recce, I have contributed to the development, maintenance, and continuous improvement 
-                          of the platform. I have worked closely with the team to build and deliver a product that 
-                          meets user expectations while providing a seamless experience. My contributions span 
-                          multiple areas of software engineering, including web development, mobile application 
-                          development, and DevOps, giving me hands-on experience across the product development lifecycle.`,
+            description: `Recce is a movie discovery and review platform that allows users to share their opinions, 
+                          explore reviews, and discover their next watch. As a Software Engineer at Recce, I have 
+                          contributed to the development, maintenance, and continuous improvement of the platform 
+                          across its web and mobile applications. I have also gained hands-on experience in cloud 
+                          engineering and DevOps, working with AWS services including ECS, EC2, S3, RDS, DynamoDB, 
+                          OpenSearch, API Gateway, and KMS. My work spans application development, cloud infrastructure, 
+                          deployment, and maintenance, giving me experience across the software development lifecycle.`,
             reverse: false
         },
         {

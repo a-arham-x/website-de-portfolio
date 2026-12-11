@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 
 const content = [
     "Got something wrong with your website? Or need a professional developer to digitize your business? Then worry not.",
-    "I'm Arham, a Full Stack Developer passionate about building robust web systems and intuitive web designs using his craft.",
+    "I'm Arham, a Full Stack Developer passionate about building robust web systems and deploying scalable applications on AWS using his craft.",
     "I have worked with multiple web development technologies including MERN Stack, Next.js, Django and Flask.",
     "Always curious, I continuously keep improving myself and expand my skill set. Need help with your website? You have me!",
 ];
