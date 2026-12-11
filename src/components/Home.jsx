@@ -33,8 +33,13 @@ function Home() {
                     <div className="image-container">
                         <img
                             className="profile-pic"
-                            src={require("./images/my_pic1.png")}
+                            src={require("./images/my_pic1.webp")}
                             alt="My portrait"
+                            width="800"
+                            height="800"
+                            loading="eager"
+                            decoding="async"
+                            fetchPriority="high"
                         />
                     </div>
                     <div className="top-text">
